@@ -19,6 +19,11 @@ Patch4:		https://src.fedoraproject.org/rpms/libtar/raw/rawhide/f/libtar-1.2.11-b
 Patch5:		https://src.fedoraproject.org/rpms/libtar/raw/rawhide/f/libtar-1.2.20-no-static-buffer.patch
 # fix programming mistakes detected by static analysis
 Patch6:		https://src.fedoraproject.org/rpms/libtar/raw/rawhide/f/libtar-1.2.20-static-analysis.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(zlib)
 Obsoletes:	%{name} <= 1.2.11-16
 
